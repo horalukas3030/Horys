@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-labelledby="title desc">
+  <title id="title">China holiday route map</title>
+  <desc id="desc">Stylized route from Beijing to Xi'an to Shanghai.</desc>
+  <rect width="680" height="420" fill="#eef1ed"/>
+  <path d="M120 90 C210 38 335 35 450 83 C560 130 616 238 568 318 C520 398 372 407 232 356 C92 305 30 182 120 90Z" fill="#f8f5eb" stroke="#c8b98d" stroke-width="4"/>
+  <path d="M362 104 C330 143 324 188 278 214 C235 238 198 253 177 301" fill="none" stroke="#2f765f" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 18"/>
+  <path d="M278 214 C338 232 397 251 486 297" fill="none" stroke="#1f5f8b" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 18"/>
+  <g font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#18202a">
+    <circle cx="362" cy="104" r="15" fill="#b64c3a"/>
+    <text x="382" y="111">Beijing</text>
+    <circle cx="278" cy="214" r="15" fill="#a97723"/>
+    <text x="300" y="222">Xi'an</text>
+    <circle cx="486" cy="297" r="15" fill="#1f5f8b"/>
+    <text x="506" y="305">Shanghai</text>
+  </g>
+  <g fill="#5e6977" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600">
+    <text x="58" y="54">Flights, hotels, and high-speed rail handoff</text>
+    <text x="58" y="382">Default route: Beijing -> Xi'an -> Shanghai</text>
+  </g>
+</svg>

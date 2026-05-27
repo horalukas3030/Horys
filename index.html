@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Guangzhou Rental Offer Agent</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand-lockup">
+        <div class="brand-mark" aria-hidden="true">GZ</div>
+        <div>
+          <p class="eyebrow">Temporary licence ready</p>
+          <h1>Guangzhou Rental Offer Agent</h1>
+        </div>
+      </div>
+      <nav class="nav-actions" aria-label="Rental providers">
+        <a href="https://en.1hai.cn/" target="_blank" rel="noreferrer">eHi</a>
+        <a href="https://www.zuche.com/" target="_blank" rel="noreferrer">CAR Inc.</a>
+        <a href="https://www.hertz.co.nz/p/car-rentals/china/guangzhou" target="_blank" rel="noreferrer">Hertz</a>
+        <a href="https://www.avis.ca/en/locations/cn/guangzhou/can" target="_blank" rel="noreferrer">Avis CAN</a>
+      </nav>
+    </header>
+
+    <main class="shell">
+      <section class="control-band">
+        <section class="profile-panel hero-panel">
+          <div class="panel-heading hero-heading">
+            <div>
+              <p class="section-kicker">Exact rental parameters</p>
+              <h2>Enter the booking details once, then compare every serious Guangzhou rental channel</h2>
+            </div>
+            <span id="readinessPill" class="status-pill">Self-drive enabled</span>
+          </div>
+
+          <div class="metric-row" aria-label="Offer summary">
+            <div class="metric">
+              <span>Rental length</span>
+              <strong id="rentalDaysMetric">3 days</strong>
+            </div>
+            <div class="metric">
+              <span>Best estimate</span>
+              <strong id="bestPriceMetric">RMB 870</strong>
+            </div>
+            <div class="metric">
+              <span>Compared</span>
+              <strong id="providerMetric">10 channels</strong>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <label>
+              Pickup location
+              <select id="pickupLocation">
+                <option value="Guangzhou Baiyun Airport (CAN)">Guangzhou Baiyun Airport (CAN)</option>
+                <option value="Guangzhou East Railway Station">Guangzhou East Railway Station</option>
+                <option value="Tianhe downtown branch">Tianhe downtown branch</option>
+                <option value="Haizhu / Kecun downtown branch">Haizhu / Kecun downtown branch</option>
+              </select>
+            </label>
+            <label>
+              Return location
+              <select id="returnLocation">
+                <option value="Same as pickup">Same as pickup</option>
+                <option value="Guangzhou Baiyun Airport (CAN)">Guangzhou Baiyun Airport (CAN)</option>
+                <option value="Guangzhou East Railway Station">Guangzhou East Railway Station</option>
+                <option value="Shenzhen branch">Shenzhen branch</option>
+              </select>
+            </label>
+            <label>
+              Pickup date
+              <input id="pickupDate" type="date" value="2026-10-05">
+            </label>
+            <label>
+              Pickup time
+              <input id="pickupTime" type="time" value="10:30">
+            </label>
+            <label>
+              Return date
+              <input id="returnDate" type="date" value="2026-10-08">
+            </label>
+            <label>
+              Return time
+              <input id="returnTime" type="time" value="10:30">
+            </label>
+            <label>
+              Vehicle class
+              <select id="vehicleClass">
+                <option value="economy">Economy sedan</option>
+                <option value="compact">Compact sedan</option>
+                <option value="suv">SUV</option>
+                <option value="mpv">MPV / 6-7 seats</option>
+                <option value="luxury">Premium / luxury</option>
+              </select>
+            </label>
+            <label>
+              Transmission
+              <select id="transmission">
+                <option value="automatic">Automatic</option>
+                <option value="manual">Manual accepted</option>
+              </select>
+            </label>
+            <label>
+              Permit class
+              <select id="permitClass">
+                <option value="C2">C2 automatic only</option>
+                <option value="C1">C1 manual or automatic</option>
+              </select>
+            </label>
+            <label>
+              Driver age
+              <input id="driverAge" type="number" min="18" max="85" value="35">
+            </label>
+            <label>
+              Passengers
+              <input id="passengers" type="number" min="1" max="7" value="2">
+            </label>
+            <label>
+              Bags
+              <input id="bags" type="number" min="0" max="8" value="2">
+            </label>
+            <label>
+              Route / destination notes
+              <input id="routeNotes" value="Guangzhou city, Foshan day trip, return to CAN">
+            </label>
+            <label>
+              Plate preference
+              <select id="platePreference">
+                <option value="local">Prefer Guangzhou local plate</option>
+                <option value="any">Any plate if rules are confirmed</option>
+                <option value="outsidePeak">Non-local plate okay outside weekday peaks</option>
+              </select>
+            </label>
+            <label>
+              Insurance preference
+              <select id="insuranceLevel">
+                <option value="full">Lowest deductible / full cover where available</option>
+                <option value="standard">Standard included cover</option>
+                <option value="compare">Show both standard and upgraded cover</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <aside class="rules-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="section-kicker">Agent rules</p>
+              <h2>What this agent prepares</h2>
+            </div>
+          </div>
+          <div class="rule-list">
+            <div class="rule-card strong-rule">
+              <span>01</span>
+              <p>You already have the temporary Chinese driving licence, so self-drive providers are included by default.</p>
+            </div>
+            <div class="rule-card">
+              <span>02</span>
+              <p>The table estimates totals and creates quote messages. Live prices still need provider confirmation.</p>
+            </div>
+            <div class="rule-card">
+              <span>03</span>
+              <p>For non-Guangzhou plates, verify current weekday 7:30-9:00 and 17:00-19:00 peak restrictions before driving into controlled areas.</p>
+            </div>
+          </div>
+          <button id="copyAllBrief" class="primary-button" type="button">Copy all quote requests</button>
+          <p id="saveStatus" class="muted" role="status"></p>
+        </aside>
+      </section>
+
+      <section class="workspace-grid">
+        <aside class="side-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="section-kicker">Sorting</p>
+              <h2>Compare offers</h2>
+            </div>
+            <button id="saveSearch" class="icon-button" type="button" title="Save search" aria-label="Save search">✓</button>
+          </div>
+
+          <label>
+            Provider channel
+            <select id="channelFilter">
+              <option value="all">All channels</option>
+              <option value="direct">Direct rental company</option>
+              <option value="aggregator">Aggregator / marketplace</option>
+              <option value="premium">Premium / international brand</option>
+            </select>
+          </label>
+          <label>
+            Sort by
+            <select id="sortBy">
+              <option value="fit">Foreigner fit</option>
+              <option value="total">Estimated total</option>
+              <option value="deposit">Deposit hold</option>
+              <option value="plate">Plate simplicity</option>
+              <option value="name">Provider name</option>
+            </select>
+          </label>
+          <label class="check-row">
+            <input id="onlyTemporaryPermitFriendly" type="checkbox" checked>
+            Show only channels suitable for temporary permit renters.
+          </label>
+          <label class="check-row">
+            <input id="onlyOnline" type="checkbox">
+            Show only online booking or quote links.
+          </label>
+
+          <div class="supplier-console">
+            <p class="section-kicker">Fast quote links</p>
+            <a class="supplier-link supplier-link-primary" href="https://en.1hai.cn/" target="_blank" rel="noreferrer">
+              <span>Most foreigner-friendly</span>
+              <strong>eHi English</strong>
+            </a>
+            <a class="supplier-link" href="https://www.zuche.com/" target="_blank" rel="noreferrer">
+              <span>Large local fleet</span>
+              <strong>CAR Inc.</strong>
+            </a>
+            <a class="supplier-link" href="https://www.hertz.co.nz/p/car-rentals/china/guangzhou" target="_blank" rel="noreferrer">
+              <span>Known locations</span>
+              <strong>Hertz Guangzhou</strong>
+            </a>
+          </div>
+        </aside>
+
+        <section class="main-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="section-kicker">Generated offers</p>
+              <h2>Guangzhou rental offer pack</h2>
+            </div>
+            <span id="resultCount" class="soft-label">10 channels</span>
+          </div>
+          <div id="agentNotice" class="notice"></div>
+
+          <div id="offerCards" class="offer-grid"></div>
+
+          <section class="car-results" aria-label="Cars matching your parameters">
+            <div class="panel-heading compact-heading">
+              <div>
+                <p class="section-kicker">Cars and total price</p>
+                <h2>Matching car options</h2>
+              </div>
+              <span id="carCount" class="soft-label">0 cars</span>
+            </div>
+            <div id="carList" class="car-grid"></div>
+          </section>
+
+          <section id="selectedCarPanel" class="selected-car-panel" aria-label="Selected car booking links"></section>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Provider</th>
+                  <th>Channel</th>
+                  <th>Estimated total</th>
+                  <th>Deposit</th>
+                  <th>Plate</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="providerRows"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section class="handoff-band">
+        <div>
+          <p class="section-kicker">Sources and limits</p>
+          <h2>Prepared for quote collection, not automatic checkout</h2>
+          <p>The agent cannot guarantee live stock or price without provider confirmation. Use the copied messages to request exact price, plate, deposit, insurance, and branch acceptance.</p>
+        </div>
+        <div class="handoff-checks">
+          <a href="https://chinadrivingguide.com/rent-a-car-in-china/" target="_blank" rel="noreferrer">Rental guide</a>
+          <a href="https://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_9733055.html" target="_blank" rel="noreferrer">Guangzhou plate rule</a>
+          <a href="https://english.beijing.gov.cn/travellinginbeijing/transportation/202005/t20200515_1898694.html?v=jt" target="_blank" rel="noreferrer">Permit rule</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
